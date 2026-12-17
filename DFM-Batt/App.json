@@ -1,0 +1,31 @@
+{
+    "author":"DFM and HC",
+    "hw": [
+	652,
+	653,
+	674,
+	675,
+	676,
+	677,
+        678,
+        679,
+        680,
+        3857,
+        3858,
+	3859,
+	3860,
+	3861,
+	3862,
+	3863,
+	3864,
+	3865,
+	3866
+    ],
+    "id":0,
+    "repo":"DFMHC",
+    "summary":{"en":"Battery tracker: define groups of packs, choose the packs for each flight, and keep their cycle counts"},
+    "name":{
+	"en":"DFM-Batt"
+    }
+}
+
