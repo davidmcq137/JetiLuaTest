@@ -1,4 +1,4 @@
-Exported from JetiLuaDFM 785a5cf (2026-12-18)
+Exported from JetiLuaDFM 0b407ee (2026-12-18)
 by TestMX/release/export.sh. Don't edit these files here: change them in
 JetiLuaDFM and export again.
 
@@ -39,9 +39,17 @@ SensorE/SensorE.lua
 SensorE/SensorE.md
 SensorE/SensorE/sensorEmulator.jsn
 SensorE/SensorE/sensorEmulatorGPS.jsn
+SensorE/examples/battery/sensorEmulator.jsn
+SensorE/examples/gps-figure/sensorEmulator.jsn
+SensorE/examples/gps-figure/sensorEmulatorGPS.jsn
+SensorE/examples/slider/sensorEmulator.jsn
+SensorE/examples/waveforms/sensorEmulator.jsn
 SensorL/SensorL.jsn
 SensorL/SensorL.lua
 SensorL/SensorL.md
+SensorL/examples/jungmeister-2021-08-28.log
+SensorL/examples/jungmeister-battery.jsn
+SensorL/examples/jungmeister.jsn
 TestMX/README.md
 TestMX/build-testmx.sh
 TestMX/build.sh
@@ -59,7 +67,6 @@ TestMX/fixtures/batt-26/Apps/DFM-Batt/BD_Global.jsn
 TestMX/fixtures/batt-26/Apps/DFM-Batt/BD_Other.jsn
 TestMX/fixtures/batt-26/Apps/DFM-Batt/BD_TestMX.jsn
 TestMX/fixtures/batt-jungmeister/Apps/SensorL/SensorL.jsn
-TestMX/fixtures/batt-jungmeister/Log/20210828/11-33-36.log
 TestMX/fixtures/batt-moved/Apps/DFM-Batt/BD_Global.jsn
 TestMX/fixtures/batt-moved/Apps/DFM-Batt/BD_TestMX.jsn
 TestMX/fonts.lua
@@ -71,6 +78,8 @@ TestMX/test/envdump-ds24-508.txt
 TestMX/test/envdump-ds24ii-606.txt
 TestMX/test/envdump-emu606.txt
 TestMX/test/envprobe.py
+TestMX/test/examples.lua
+TestMX/test/exprobe.lua
 TestMX/test/fontdump-ds16-506.txt
 TestMX/test/fontdump-ds24-508.txt
 TestMX/test/fontdump-ds24ii-606.txt
