@@ -1,4 +1,4 @@
-Exported from JetiLuaDFM 3547ea0 (2026-12-17)
+Exported from JetiLuaDFM c395a6c (2026-12-18)
 by TestMX/release/export.sh. Don't edit these files here: change them in
 JetiLuaDFM and export again.
 
@@ -63,6 +63,8 @@ TestMX/fixtures/batt-jungmeister/Log/20210828/11-33-36.log
 TestMX/fixtures/batt-moved/Apps/DFM-Batt/BD_Global.jsn
 TestMX/fixtures/batt-moved/Apps/DFM-Batt/BD_TestMX.jsn
 TestMX/fonts.lua
+TestMX/jeti-lc.c
+TestMX/jeti-lua.patch
 TestMX/test/16-56-45.log.gz
 TestMX/test/envdump-ds16-506.txt
 TestMX/test/envdump-ds24-508.txt
@@ -76,6 +78,9 @@ TestMX/test/fontdump-emu606.txt
 TestMX/test/fontfit.py
 TestMX/test/gpstest-ds24-508.txt
 TestMX/test/gpstest-emu606.txt
+TestMX/test/lc-sample-g.lc
+TestMX/test/lc-sample.lc
+TestMX/test/lc-sample.lua
 TestMX/test/run-tests.sh
 TestMX/testmx-uid.lua
 TestMX/testmx.lua
